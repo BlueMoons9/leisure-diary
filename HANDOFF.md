@@ -7,7 +7,7 @@
 - Supabase 연결 정보: 루트 config.env (git 제외, 사용자가 채움, 견본 config.env.example) → node scripts/make-config.mjs 로 out/site/js/config.js 생성 (git 제외)
 - 주의: GitHub Pages 올릴 때 GitHub Actions 에서 비밀값(환경변수)으로 make-config.mjs 실행해 config.js 생성
 - 시크릿호 예약 사이트: 로그인 없이 보임, 시크릿호 PA_N_UID=5342, 이름 "황*태(1명/11)" 형태
-- gh 설치됨(2.106.1, C:\Program Files\GitHub CLI\gh.exe), 로그인 전. GitHub 원격 저장소 아직 없음
+- gh 설치·로그인 완료 (계정 BlueMoons9, 권한 repo). 자동 배포 파일 올리려면 workflow 권한 추가 필요. GitHub 원격 저장소 아직 없음
 
 ## 다음 할 일
 - 사용자 시안 확인 → 고칠 점 반영
