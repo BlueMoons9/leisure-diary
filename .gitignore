@@ -3,5 +3,7 @@ Thumbs.db
 _trash/
 *.tmp
 
-# Supabase 연결 정보 (개인 설정, git 에 올리지 않음)
+# Supabase 연결 정보 (git 에 올리지 않음)
+.env
+# .env 로 자동 생성되는 파일
 out/site/js/config.js
