@@ -7,7 +7,7 @@
 - Supabase 연결 정보: 루트 config.env (git 제외, 사용자가 채움, 견본 config.env.example) → node scripts/make-config.mjs 로 out/site/js/config.js 생성 (git 제외)
 - 주의: GitHub Pages 올릴 때 GitHub Actions 에서 비밀값(환경변수)으로 make-config.mjs 실행해 config.js 생성
 - 시크릿호 예약 사이트: 로그인 없이 보임, 시크릿호 PA_N_UID=5342, 이름 "황*태(1명/11)" 형태
-- GitHub: 저장소 BlueMoons9/leisure-diary (공개) 만듦, 비밀값 SUPABASE_URL·SUPABASE_PUBLISHABLE_KEY 등록. 아직 못 올림: workflow 권한 필요 (gh auth refresh -s workflow) → git push -u origin dev → Pages 켜기(build_type workflow)
+- GitHub: 저장소 BlueMoons9/leisure-diary (공개, 기본 가지 dev). dev 에 push 하면 자동으로 사이트 올라감 → https://bluemoons9.github.io/leisure-diary/ (2026-12-14 첫 배포 성공). github-pages 환경에 dev 배포 허용 추가함
 - 이 폴더 git 작성자 메일 don3don4@gmail.com (전역 설정은 회사 메일 그대로). 기본 가지 이름 dev
 
 ## 다음 할 일
