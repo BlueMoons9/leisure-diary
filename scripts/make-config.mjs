@@ -14,7 +14,7 @@ if (existsSync(join(root, 'config.env'))) {
   }
 }
 const get = k => process.env[k] || env[k] || '';
-const cfg = { SUPABASE_URL: get('SUPABASE_URL'), SUPABASE_PUBLISHABLE_KEY: get('SUPABASE_PUBLISHABLE_KEY') };
+const cfg = { SUPABASE_URL: get('SUPABASE_URL'), SUPABASE_PUBLISHABLE_KEY: get('SUPABASE_PUBLISHABLE_KEY'), LOGIN_EMAIL: get('LOGIN_EMAIL') };
 const missing = Object.entries(cfg).filter(([, v]) => !v || v.includes('여기에')).map(([k]) => k);
 
 writeFileSync(join(root, 'out/site/js/config.js'),
