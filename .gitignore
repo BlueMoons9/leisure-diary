@@ -2,3 +2,6 @@
 Thumbs.db
 _trash/
 *.tmp
+
+# Supabase 연결 정보 (개인 설정, git 에 올리지 않음)
+out/site/js/config.js
